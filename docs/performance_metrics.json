@@ -1,0 +1,113 @@
+{
+  "circuit": "barber",
+  "total_laps": 15,
+  "golden_lap": 15,
+  "performance_data": [
+    {
+      "lap": 15,
+      "avg_speed": 135.65170886075947,
+      "max_speed": 188.82,
+      "duration": 11520.781,
+      "data_points": 3098
+    },
+    {
+      "lap": 14,
+      "avg_speed": 135.08238307349666,
+      "max_speed": 188.36,
+      "duration": 11534.956,
+      "data_points": 4398
+    },
+    {
+      "lap": 7,
+      "avg_speed": 134.9166255605381,
+      "max_speed": 190.27,
+      "duration": 11537.06,
+      "data_points": 4370
+    },
+    {
+      "lap": 13,
+      "avg_speed": 134.72087150837987,
+      "max_speed": 187.62,
+      "duration": 11535.692,
+      "data_points": 4398
+    },
+    {
+      "lap": 6,
+      "avg_speed": 134.4050777777778,
+      "max_speed": 189.88,
+      "duration": 11537.778,
+      "data_points": 4384
+    },
+    {
+      "lap": 8,
+      "avg_speed": 134.24,
+      "max_speed": 189.83,
+      "duration": 11537.4,
+      "data_points": 4352
+    },
+    {
+      "lap": 10,
+      "avg_speed": 134.01451467268623,
+      "max_speed": 190.85,
+      "duration": 11536.98,
+      "data_points": 4336
+    },
+    {
+      "lap": 12,
+      "avg_speed": 134.00334068357222,
+      "max_speed": 189.14,
+      "duration": 11536.782,
+      "data_points": 4447
+    },
+    {
+      "lap": 9,
+      "avg_speed": 133.88898863636362,
+      "max_speed": 190.48,
+      "duration": 11537.085,
+      "data_points": 4263
+    },
+    {
+      "lap": 11,
+      "avg_speed": 133.0744721906924,
+      "max_speed": 189.7,
+      "duration": 11537.492,
+      "data_points": 4294
+    },
+    {
+      "lap": 3,
+      "avg_speed": 131.62732673267325,
+      "max_speed": 189.81,
+      "duration": 11604.207,
+      "data_points": 4410
+    },
+    {
+      "lap": 2,
+      "avg_speed": 120.65286163522013,
+      "max_speed": 187.53,
+      "duration": 11547.938,
+      "data_points": 3140
+    },
+    {
+      "lap": 5,
+      "avg_speed": 120.52606393606393,
+      "max_speed": 189.39,
+      "duration": 11560.966,
+      "data_points": 4894
+    },
+    {
+      "lap": 4,
+      "avg_speed": 113.52268867924528,
+      "max_speed": 190.05,
+      "duration": 11598.664,
+      "data_points": 5205
+    },
+    {
+      "lap": 1,
+      "avg_speed": 91.0385046728972,
+      "max_speed": 135.12,
+      "duration": 48.881,
+      "data_points": 1049
+    }
+  ],
+  "analysis_timestamp": "2025-11-13 13:53:03.267407"
+}

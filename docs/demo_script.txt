@@ -1,0 +1,40 @@
+
+    DEMO SCRIPT - AI RACING LINE OPTIMIZER COACH
+    ============================================
+
+    [0:00-0:20] INTRODUCTION
+    - Show Toyota GR Cup branding and project title
+    - "Transforming driver development through AI and data analytics"
+
+    [0:20-1:00] PROBLEM STATEMENT  
+    - "Traditional racing coaching relies on subjective feedback and limited data"
+    - "Drivers struggle to identify specific, measurable areas for improvement"
+    - "Our solution: AI-powered, data-driven performance optimization"
+
+    [1:00-2:00] LIVE DEMONSTRATION
+    - Show real telemetry data processing in action
+    - Demonstrate golden lap identification: Lap N/A at 134.9 km/h
+    - Highlight performance gap: 14.3 km/h advantage
+    - Show driver inputs analysis with specific improvements
+
+    [2:00-2:30] AI INSIGHTS GENERATION
+    - Demonstrate automated insight generation
+    - Show specific, actionable recommendations
+    - Highlight consistency analysis: Needs Improvement rating
+
+    [2:30-3:00] PRACTICAL APPLICATION
+    - Show practice drills and improvement targets
+    - Demonstrate how drivers can implement recommendations
+    - Show tracking and progress monitoring
+
+    [3:00-3:30] BUSINESS VALUE
+    - "Accelerates driver development by providing objective feedback"
+    - "Reduces time to identify and correct performance issues" 
+    - "Works with existing GR Cup telemetry infrastructure"
+    - "Scalable across entire racing program"
+
+    [3:30-4:00] CONCLUSION
+    - Recap key benefits and technical achievements
+    - Call to action for implementation
+    - Toyota GR Cup partnership opportunity
+        

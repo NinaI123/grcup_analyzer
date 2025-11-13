@@ -1,0 +1,490 @@
+{
+  "barber": {
+    "type": "flat",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber",
+    "races": {},
+    "files": {
+      "03_Provisional Results_Race 1_Anonymized.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\03_Provisional Results_Race 1_Anonymized.CSV",
+        "size_mb": 0.0023479461669921875
+      },
+      "03_Provisional Results_Race 2_Anonymized.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\03_Provisional Results_Race 2_Anonymized.CSV",
+        "size_mb": 0.0023412704467773438
+      },
+      "03_Results GR Cup Race 2 Official_Anonymized.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\03_Results GR Cup Race 2 Official_Anonymized.CSV",
+        "size_mb": 0.0023412704467773438
+      },
+      "05_Provisional Results by Class_Race 1_Anonymized.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\05_Provisional Results by Class_Race 1_Anonymized.CSV",
+        "size_mb": 0.0015363693237304688
+      },
+      "05_Provisional Results by Class_Race 2_Anonymized.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\05_Provisional Results by Class_Race 2_Anonymized.CSV",
+        "size_mb": 0.00153350830078125
+      },
+      "05_Results by Class GR Cup Race 1 Official_Anonymized.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\05_Results by Class GR Cup Race 1 Official_Anonymized.CSV",
+        "size_mb": 0.0015363693237304688
+      },
+      "23_AnalysisEnduranceWithSections_Race 1_Anonymized.CSV": {
+        "type": "section_analysis",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\23_AnalysisEnduranceWithSections_Race 1_Anonymized.CSV",
+        "size_mb": 0.1360483169555664
+      },
+      "23_AnalysisEnduranceWithSections_Race 2_Anonymized.CSV": {
+        "type": "section_analysis",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\23_AnalysisEnduranceWithSections_Race 2_Anonymized.CSV",
+        "size_mb": 0.14118289947509766
+      },
+      "26_Weather_Race 1_Anonymized.CSV": {
+        "type": "weather",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\26_Weather_Race 1_Anonymized.CSV",
+        "size_mb": 0.0026063919067382812
+      },
+      "26_Weather_Race 2_Anonymized.CSV": {
+        "type": "weather",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\26_Weather_Race 2_Anonymized.CSV",
+        "size_mb": 0.0026645660400390625
+      },
+      "99_Best 10 Laps By Driver_Race 1_Anonymized.CSV": {
+        "type": "best_laps",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\99_Best 10 Laps By Driver_Race 1_Anonymized.CSV",
+        "size_mb": 0.0033826828002929688
+      },
+      "99_Best 10 Laps By Driver_Race 2_Anonymized.CSV": {
+        "type": "best_laps",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\99_Best 10 Laps By Driver_Race 2_Anonymized.CSV",
+        "size_mb": 0.0033779144287109375
+      },
+      "R1_barber_lap_end.csv": {
+        "type": "lap_end",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R1_barber_lap_end.csv",
+        "size_mb": 0.0633993148803711
+      },
+      "R1_barber_lap_start.csv": {
+        "type": "lap_start",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R1_barber_lap_start.csv",
+        "size_mb": 0.06341838836669922
+      },
+      "R1_barber_lap_time.csv": {
+        "type": "lap_timing",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R1_barber_lap_time.csv",
+        "size_mb": 0.0633993148803711
+      },
+      "R1_barber_telemetry_data.csv": {
+        "type": "telemetry",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R1_barber_telemetry_data.csv",
+        "size_mb": 1485.1337451934814
+      },
+      "R2_barber_lap_end.csv": {
+        "type": "lap_end",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R2_barber_lap_end.csv",
+        "size_mb": 0.0660715103149414
+      },
+      "R2_barber_lap_start.csv": {
+        "type": "lap_start",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R2_barber_lap_start.csv",
+        "size_mb": 0.06609058380126953
+      },
+      "R2_barber_lap_time.csv": {
+        "type": "lap_timing",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R2_barber_lap_time.csv",
+        "size_mb": 0.0660715103149414
+      },
+      "R2_barber_telemetry_data.csv": {
+        "type": "telemetry",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R2_barber_telemetry_data.csv",
+        "size_mb": 1510.0228691101074
+      }
+    }
+  },
+  "COTA": {
+    "type": "nested",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA",
+    "races": {
+      "Race 1": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1",
+        "file_count": 10,
+        "files": {
+          "00_Results GR Cup Race 1 Official_Anonymized.CSV": {
+            "type": "results",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\00_Results GR Cup Race 1 Official_Anonymized.CSV",
+            "size_mb": 0.0032281875610351562
+          },
+          "03_Provisional Results_Race 1_Anonymized.CSV": {
+            "type": "results",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\03_Provisional Results_Race 1_Anonymized.CSV",
+            "size_mb": 0.0032281875610351562
+          },
+          "05_Provisional Results by Class_Race 1_Anonymized.CSV": {
+            "type": "results_by_class",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\05_Provisional Results by Class_Race 1_Anonymized.CSV",
+            "size_mb": 0.0020971298217773438
+          },
+          "23_AnalysisEnduranceWithSections_Race 1_Anonymized.CSV": {
+            "type": "section_analysis",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\23_AnalysisEnduranceWithSections_Race 1_Anonymized.CSV",
+            "size_mb": 0.1158761978149414
+          },
+          "26_Weather_Race 1_Anonymized.CSV": {
+            "type": "weather",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\26_Weather_Race 1_Anonymized.CSV",
+            "size_mb": 0.0028772354125976562
+          },
+          "99_Best 10 Laps By Driver_Race 1_Anonymized.CSV": {
+            "type": "best_laps",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\99_Best 10 Laps By Driver_Race 1_Anonymized.CSV",
+            "size_mb": 0.004395484924316406
+          },
+          "COTA_lap_end_time_R1.csv": {
+            "type": "lap_end",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\COTA_lap_end_time_R1.csv",
+            "size_mb": 0.08408832550048828
+          },
+          "COTA_lap_start_time_R1.csv": {
+            "type": "lap_start",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\COTA_lap_start_time_R1.csv",
+            "size_mb": 0.08400535583496094
+          },
+          "COTA_lap_time_R1.csv": {
+            "type": "lap_timing",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\COTA_lap_time_R1.csv",
+            "size_mb": 0.07184696197509766
+          },
+          "R1_cota_telemetry_data.csv": {
+            "type": "telemetry",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\R1_cota_telemetry_data.csv",
+            "size_mb": 2209.7833852767944
+          }
+        }
+      },
+      "Race 2": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2",
+        "file_count": 9,
+        "files": {
+          "03_Provisional Results_ Race 2_Anonymized.CSV": {
+            "type": "results",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\03_Provisional Results_ Race 2_Anonymized.CSV",
+            "size_mb": 0.0032329559326171875
+          },
+          "05_Provisional Results by Class_ Race 2_Anonymized.CSV": {
+            "type": "results_by_class",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\05_Provisional Results by Class_ Race 2_Anonymized.CSV",
+            "size_mb": 0.002105712890625
+          },
+          "23_AnalysisEnduranceWithSections_ Race 2_Anonymized.CSV": {
+            "type": "section_analysis",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\23_AnalysisEnduranceWithSections_ Race 2_Anonymized.CSV",
+            "size_mb": 0.12064456939697266
+          },
+          "26_Weather_ Race 2_Anonymized.CSV": {
+            "type": "weather",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\26_Weather_ Race 2_Anonymized.CSV",
+            "size_mb": 0.0029354095458984375
+          },
+          "99_Best 10 Laps By Driver_ Race 2_Anonymized.CSV": {
+            "type": "best_laps",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\99_Best 10 Laps By Driver_ Race 2_Anonymized.CSV",
+            "size_mb": 0.004567146301269531
+          },
+          "COTA_lap_end_time_R2.csv": {
+            "type": "lap_end",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\COTA_lap_end_time_R2.csv",
+            "size_mb": 0.08488750457763672
+          },
+          "COTA_lap_start_time_R2.csv": {
+            "type": "lap_start",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\COTA_lap_start_time_R2.csv",
+            "size_mb": 0.08481216430664062
+          },
+          "COTA_lap_time_R2.csv": {
+            "type": "lap_timing",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\COTA_lap_time_R2.csv",
+            "size_mb": 0.0726156234741211
+          },
+          "R2_cota_telemetry_data.csv": {
+            "type": "telemetry",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\R2_cota_telemetry_data.csv",
+            "size_mb": 2143.240466117859
+          }
+        }
+      }
+    },
+    "files": {}
+  },
+  "indianapolis": {
+    "type": "flat",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis",
+    "races": {},
+    "files": {
+      "03_GR Cup Race 1 Official Results.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\03_GR Cup Race 1 Official Results.CSV",
+        "size_mb": 0.004634857177734375
+      },
+      "03_GR Cup Race 2 Official Results.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\03_GR Cup Race 2 Official Results.CSV",
+        "size_mb": 0.004656791687011719
+      },
+      "03_Provisional Results_Race 1.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\03_Provisional Results_Race 1.CSV",
+        "size_mb": 0.004634857177734375
+      },
+      "03_Provisional Results_Race 2.CSV": {
+        "type": "results",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\03_Provisional Results_Race 2.CSV",
+        "size_mb": 0.004656791687011719
+      },
+      "05_GR Cup Race 1 Official Results by Class.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\05_GR Cup Race 1 Official Results by Class.CSV",
+        "size_mb": 0.003200531005859375
+      },
+      "05_GR Cup Race 2 Official Results by Class.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\05_GR Cup Race 2 Official Results by Class.CSV",
+        "size_mb": 0.0032224655151367188
+      },
+      "05_Provisional Results by Class_Race 1.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\05_Provisional Results by Class_Race 1.CSV",
+        "size_mb": 0.003200531005859375
+      },
+      "05_Provisionals Results by Class_Race 2.CSV": {
+        "type": "results_by_class",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\05_Provisionals Results by Class_Race 2.CSV",
+        "size_mb": 0.0032224655151367188
+      },
+      "23_AnalysisEnduranceWithSections_Race 1.CSV": {
+        "type": "section_analysis",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\23_AnalysisEnduranceWithSections_Race 1.CSV",
+        "size_mb": 0.1877002716064453
+      },
+      "23_AnalysisEnduranceWithSections_Race 2.CSV": {
+        "type": "section_analysis",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\23_AnalysisEnduranceWithSections_Race 2.CSV",
+        "size_mb": 0.17392730712890625
+      },
+      "26_Weather_Race 1.CSV": {
+        "type": "weather",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\26_Weather_Race 1.CSV",
+        "size_mb": 0.0030336380004882812
+      },
+      "26_Weather_Race 2.CSV": {
+        "type": "weather",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\26_Weather_Race 2.CSV",
+        "size_mb": 0.0028972625732421875
+      },
+      "99_Best 10 Laps By Driver_Race 1.CSV": {
+        "type": "best_laps",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\99_Best 10 Laps By Driver_Race 1.CSV",
+        "size_mb": 0.005406379699707031
+      },
+      "99_Best 10 Laps By Driver_Race 2.CSV": {
+        "type": "best_laps",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\99_Best 10 Laps By Driver_Race 2.CSV",
+        "size_mb": 0.005478858947753906
+      },
+      "GR Drivers Championship-1.csv": {
+        "type": "other",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\GR Drivers Championship-1.csv",
+        "size_mb": 0.023232460021972656
+      },
+      "R1_indianapolis_motor_speedway_lap_end.csv": {
+        "type": "lap_end",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R1_indianapolis_motor_speedway_lap_end.csv",
+        "size_mb": 0.08491897583007812
+      },
+      "R1_indianapolis_motor_speedway_lap_start.csv": {
+        "type": "lap_start",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R1_indianapolis_motor_speedway_lap_start.csv",
+        "size_mb": 0.08429718017578125
+      },
+      "R1_indianapolis_motor_speedway_lap_time.csv": {
+        "type": "lap_timing",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R1_indianapolis_motor_speedway_lap_time.csv",
+        "size_mb": 0.08491897583007812
+      },
+      "R1_indianapolis_motor_speedway_telemetry.csv": {
+        "type": "telemetry",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R1_indianapolis_motor_speedway_telemetry.csv",
+        "size_mb": 2847.8288221359253
+      },
+      "R2_indianapolis_motor_speedway_lap_end.csv": {
+        "type": "lap_end",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R2_indianapolis_motor_speedway_lap_end.csv",
+        "size_mb": 0.07640266418457031
+      },
+      "R2_indianapolis_motor_speedway_lap_start.csv": {
+        "type": "lap_start",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R2_indianapolis_motor_speedway_lap_start.csv",
+        "size_mb": 0.07624435424804688
+      },
+      "R2_indianapolis_motor_speedway_lap_time.csv": {
+        "type": "lap_timing",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R2_indianapolis_motor_speedway_lap_time.csv",
+        "size_mb": 0.07605648040771484
+      },
+      "R2_indianapolis_motor_speedway_telemetry.csv": {
+        "type": "telemetry",
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R2_indianapolis_motor_speedway_telemetry.csv",
+        "size_mb": 3064.4402475357056
+      }
+    }
+  },
+  "road-america": {
+    "type": "nested",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\road-america",
+    "races": {
+      "Road America": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\road-america\\Road America",
+        "file_count": 0,
+        "files": {}
+      }
+    },
+    "files": {}
+  },
+  "sebring": {
+    "type": "nested",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\sebring",
+    "races": {
+      "Sebring": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\sebring\\Sebring",
+        "file_count": 0,
+        "files": {}
+      }
+    },
+    "files": {}
+  },
+  "Sonoma": {
+    "type": "nested",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma",
+    "races": {
+      "Race 1": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1",
+        "file_count": 9,
+        "files": {
+          "03_Results_Anonymized.CSV": {
+            "type": "results",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\03_Results_Anonymized.CSV",
+            "size_mb": 0.0032453536987304688
+          },
+          "05_Results by Class_Race 1_Anonymized.CSV": {
+            "type": "results_by_class",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\05_Results by Class_Race 1_Anonymized.CSV",
+            "size_mb": 0.00213623046875
+          },
+          "23_AnalysisEnduranceWithSections_Race 1_Anonymized.CSV": {
+            "type": "section_analysis",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\23_AnalysisEnduranceWithSections_Race 1_Anonymized.CSV",
+            "size_mb": 0.15684795379638672
+          },
+          "26_Weather_Race 1_Anonymized.CSV": {
+            "type": "weather",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\26_Weather_Race 1_Anonymized.CSV",
+            "size_mb": 0.00295257568359375
+          },
+          "99_Best 10 Laps By Driver_Race 1_Anonymized.CSV": {
+            "type": "best_laps",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\99_Best 10 Laps By Driver_Race 1_Anonymized.CSV",
+            "size_mb": 0.0046024322509765625
+          },
+          "sonoma_lap_end_time_R1.csv": {
+            "type": "lap_end",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\sonoma_lap_end_time_R1.csv",
+            "size_mb": 0.14072322845458984
+          },
+          "sonoma_lap_start_time_R1.csv": {
+            "type": "lap_start",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\sonoma_lap_start_time_R1.csv",
+            "size_mb": 0.14068889617919922
+          },
+          "sonoma_lap_time_R1.csv": {
+            "type": "lap_timing",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\sonoma_lap_time_R1.csv",
+            "size_mb": 0.12061119079589844
+          },
+          "sonoma_telemetry_R1.csv": {
+            "type": "telemetry",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\sonoma_telemetry_R1.csv",
+            "size_mb": 3475.2464141845703
+          }
+        }
+      },
+      "Race 2": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2",
+        "file_count": 9,
+        "files": {
+          "03_Provisional_Results_Race 2_Anonymized.CSV": {
+            "type": "results",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\03_Provisional_Results_Race 2_Anonymized.CSV",
+            "size_mb": 0.0040435791015625
+          },
+          "03_Results_Anonymized.CSV": {
+            "type": "results",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\03_Results_Anonymized.CSV",
+            "size_mb": 0.0032510757446289062
+          },
+          "05_Provisional_Results by Class_Race 2_Anonymized.CSV": {
+            "type": "results_by_class",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\05_Provisional_Results by Class_Race 2_Anonymized.CSV",
+            "size_mb": 0.0021390914916992188
+          },
+          "23_AnalysisEnduranceWithSections_Race 2_Anonymized.CSV": {
+            "type": "section_analysis",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\23_AnalysisEnduranceWithSections_Race 2_Anonymized.CSV",
+            "size_mb": 0.11964035034179688
+          },
+          "99_Best 10 Laps By Driver_Race 2_Anonymized.CSV": {
+            "type": "best_laps",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\99_Best 10 Laps By Driver_Race 2_Anonymized.CSV",
+            "size_mb": 0.0045948028564453125
+          },
+          "sonoma_lap_end_time_R2.csv": {
+            "type": "lap_end",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\sonoma_lap_end_time_R2.csv",
+            "size_mb": 0.09221553802490234
+          },
+          "sonoma_lap_start_time_R2.csv": {
+            "type": "lap_start",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\sonoma_lap_start_time_R2.csv",
+            "size_mb": 0.0922403335571289
+          },
+          "sonoma_lap_time_R2.csv": {
+            "type": "lap_timing",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\sonoma_lap_time_R2.csv",
+            "size_mb": 0.07893657684326172
+          },
+          "sonoma_telemetry_R2.csv": {
+            "type": "telemetry",
+            "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\sonoma_telemetry_R2.csv",
+            "size_mb": 1725.958797454834
+          }
+        }
+      }
+    },
+    "files": {}
+  },
+  "virginia-international-raceway": {
+    "type": "nested",
+    "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\virginia-international-raceway",
+    "races": {
+      "VIR": {
+        "path": "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\virginia-international-raceway\\VIR",
+        "file_count": 0,
+        "files": {}
+      }
+    },
+    "files": {}
+  }
+}

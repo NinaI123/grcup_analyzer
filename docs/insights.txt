@@ -1,0 +1,18 @@
+TOYOTA GR CUP - RACING LINE OPTIMIZER COACH
+==================================================
+
+ANALYSIS SUMMARY:
+  Analyzed 11 laps from barber
+
+GOLDEN LAP:
+  Lap 7 is the fastest at 134.9 km/h
+
+PERFORMANCE GAP:
+  14.3 km/h faster than Lap 2
+
+KEY INSIGHT:
+  Consistent cornering speed is the main performance differentiator
+
+RECOMMENDATION:
+  Focus on smoother throttle and brake inputs through corners
+

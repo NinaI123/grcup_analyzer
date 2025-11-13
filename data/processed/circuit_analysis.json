@@ -1,0 +1,218 @@
+{
+  "barber": {
+    "circuit_name": "barber",
+    "structure_type": "flat",
+    "telemetry_files": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R1_barber_telemetry_data.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R2_barber_telemetry_data.csv"
+    ],
+    "lap_data": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R1_barber_lap_time.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\barber\\R2_barber_lap_time.csv"
+    ],
+    "race_events": [],
+    "golden_laps": {},
+    "telemetry_columns": [
+      "expire_at",
+      "lap",
+      "meta_event",
+      "meta_session",
+      "meta_source",
+      "meta_time",
+      "original_vehicle_id",
+      "outing",
+      "telemetry_name",
+      "telemetry_value",
+      "timestamp",
+      "vehicle_id",
+      "vehicle_number"
+    ],
+    "sample_rows": 2000,
+    "unique_cars": 0,
+    "car_ids": [],
+    "data_types": {
+      "expire_at": "float64",
+      "lap": "int64",
+      "meta_event": "object",
+      "meta_session": "object",
+      "meta_source": "object",
+      "meta_time": "object",
+      "original_vehicle_id": "object",
+      "outing": "int64",
+      "telemetry_name": "object",
+      "telemetry_value": "float64",
+      "timestamp": "object",
+      "vehicle_id": "object",
+      "vehicle_number": "int64"
+    },
+    "numeric_stats": {}
+  },
+  "COTA": {
+    "circuit_name": "COTA",
+    "structure_type": "nested",
+    "telemetry_files": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\R1_cota_telemetry_data.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\R2_cota_telemetry_data.csv"
+    ],
+    "lap_data": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 1\\COTA_lap_time_R1.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\COTA\\Race 2\\COTA_lap_time_R2.csv"
+    ],
+    "race_events": [],
+    "golden_laps": {},
+    "telemetry_columns": [
+      "expire_at",
+      "lap",
+      "meta_event",
+      "meta_session",
+      "meta_source",
+      "meta_time",
+      "original_vehicle_id",
+      "outing",
+      "telemetry_name",
+      "telemetry_value",
+      "timestamp",
+      "vehicle_id",
+      "vehicle_number"
+    ],
+    "sample_rows": 2000,
+    "unique_cars": 0,
+    "car_ids": [],
+    "data_types": {
+      "expire_at": "float64",
+      "lap": "int64",
+      "meta_event": "object",
+      "meta_session": "object",
+      "meta_source": "object",
+      "meta_time": "object",
+      "original_vehicle_id": "object",
+      "outing": "int64",
+      "telemetry_name": "object",
+      "telemetry_value": "float64",
+      "timestamp": "object",
+      "vehicle_id": "object",
+      "vehicle_number": "int64"
+    },
+    "numeric_stats": {}
+  },
+  "indianapolis": {
+    "circuit_name": "indianapolis",
+    "structure_type": "flat",
+    "telemetry_files": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R1_indianapolis_motor_speedway_telemetry.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R2_indianapolis_motor_speedway_telemetry.csv"
+    ],
+    "lap_data": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R1_indianapolis_motor_speedway_lap_time.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\indianapolis\\R2_indianapolis_motor_speedway_lap_time.csv"
+    ],
+    "race_events": [],
+    "golden_laps": {},
+    "telemetry_columns": [
+      "expire_at",
+      "lap",
+      "meta_event",
+      "meta_session",
+      "meta_source",
+      "meta_time",
+      "original_vehicle_id",
+      "outing",
+      "telemetry_name",
+      "telemetry_value",
+      "timestamp",
+      "vehicle_id",
+      "vehicle_number"
+    ],
+    "sample_rows": 2000,
+    "unique_cars": 0,
+    "car_ids": [],
+    "data_types": {
+      "expire_at": "float64",
+      "lap": "int64",
+      "meta_event": "object",
+      "meta_session": "object",
+      "meta_source": "object",
+      "meta_time": "object",
+      "original_vehicle_id": "object",
+      "outing": "int64",
+      "telemetry_name": "object",
+      "telemetry_value": "float64",
+      "timestamp": "object",
+      "vehicle_id": "object",
+      "vehicle_number": "int64"
+    },
+    "numeric_stats": {}
+  },
+  "road-america": {
+    "circuit_name": "road-america",
+    "structure_type": "nested",
+    "telemetry_files": [],
+    "lap_data": [],
+    "race_events": [],
+    "golden_laps": {}
+  },
+  "sebring": {
+    "circuit_name": "sebring",
+    "structure_type": "nested",
+    "telemetry_files": [],
+    "lap_data": [],
+    "race_events": [],
+    "golden_laps": {}
+  },
+  "Sonoma": {
+    "circuit_name": "Sonoma",
+    "structure_type": "nested",
+    "telemetry_files": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\sonoma_telemetry_R1.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\sonoma_telemetry_R2.csv"
+    ],
+    "lap_data": [
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 1\\sonoma_lap_time_R1.csv",
+      "C:\\Users\\ninai\\learning\\grcup-analyzer\\data\\raw\\Sonoma\\Race 2\\sonoma_lap_time_R2.csv"
+    ],
+    "race_events": [],
+    "golden_laps": {},
+    "telemetry_columns": [
+      "expire_at",
+      "lap",
+      "meta_event",
+      "meta_session",
+      "meta_source",
+      "meta_time",
+      "original_vehicle_id",
+      "outing",
+      "telemetry_name",
+      "telemetry_value",
+      "timestamp",
+      "vehicle_id",
+      "vehicle_number"
+    ],
+    "sample_rows": 2000,
+    "unique_cars": 0,
+    "car_ids": [],
+    "data_types": {
+      "expire_at": "float64",
+      "lap": "int64",
+      "meta_event": "object",
+      "meta_session": "object",
+      "meta_source": "object",
+      "meta_time": "object",
+      "original_vehicle_id": "object",
+      "outing": "int64",
+      "telemetry_name": "object",
+      "telemetry_value": "float64",
+      "timestamp": "object",
+      "vehicle_id": "object",
+      "vehicle_number": "int64"
+    },
+    "numeric_stats": {}
+  },
+  "virginia-international-raceway": {
+    "circuit_name": "virginia-international-raceway",
+    "structure_type": "nested",
+    "telemetry_files": [],
+    "lap_data": [],
+    "race_events": [],
+    "golden_laps": {}
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "file_path": "data\\raw\\barber\\R1_barber_telemetry_data.csv",
+  "columns": [
+    "expire_at",
+    "lap",
+    "meta_event",
+    "meta_session",
+    "meta_source",
+    "meta_time",
+    "original_vehicle_id",
+    "outing",
+    "telemetry_name",
+    "telemetry_value",
+    "timestamp",
+    "vehicle_id",
+    "vehicle_number"
+  ],
+  "data_types": {
+    "expire_at": "float64",
+    "lap": "int64",
+    "meta_event": "object",
+    "meta_session": "object",
+    "meta_source": "object",
+    "meta_time": "object",
+    "original_vehicle_id": "object",
+    "outing": "int64",
+    "telemetry_name": "object",
+    "telemetry_value": "float64",
+    "timestamp": "object",
+    "vehicle_id": "object",
+    "vehicle_number": "int64"
+  },
+  "potential_car_ids": [
+    "original_vehicle_id",
+    "vehicle_id",
+    "vehicle_number"
+  ],
+  "sample_data": [
+    {
+      "expire_at": NaN,
+      "lap": 2,
+      "meta_event": "I_R06_2025-09-07",
+      "meta_session": "R1",
+      "meta_source": "kafka:gr-raw",
+      "meta_time": "2025-09-06T18:40:41.926Z",
+      "original_vehicle_id": "GR86-002-000",
+      "outing": 0,
+      "telemetry_name": "accx_can",
+      "telemetry_value": 0.346,
+      "timestamp": "2025-09-05T00:28:20.593Z",
+      "vehicle_id": "GR86-002-000",
+      "vehicle_number": 0
+    },
+    {
+      "expire_at": NaN,
+      "lap": 2,
+      "meta_event": "I_R06_2025-09-07",
+      "meta_session": "R1",
+      "meta_source": "kafka:gr-raw",
+      "meta_time": "2025-09-06T18:40:41.926Z",
+      "original_vehicle_id": "GR86-002-000",
+      "outing": 0,
+      "telemetry_name": "accy_can",
+      "telemetry_value": -0.074,
+      "timestamp": "2025-09-05T00:28:20.593Z",
+      "vehicle_id": "GR86-002-000",
+      "vehicle_number": 0
+    },
+    {
+      "expire_at": NaN,
+      "lap": 2,
+      "meta_event": "I_R06_2025-09-07",
+      "meta_session": "R1",
+      "meta_source": "kafka:gr-raw",
+      "meta_time": "2025-09-06T18:40:41.926Z",
+      "original_vehicle_id": "GR86-002-000",
+      "outing": 0,
+      "telemetry_name": "aps",
+      "telemetry_value": 100.0,
+      "timestamp": "2025-09-05T00:28:20.593Z",
+      "vehicle_id": "GR86-002-000",
+      "vehicle_number": 0
+    }
+  ]
+}

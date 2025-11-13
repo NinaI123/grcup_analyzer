@@ -1,0 +1,44 @@
+{
+  "barber": {
+    "telemetry_files": 2,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "flat"
+  },
+  "COTA": {
+    "telemetry_files": 2,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "nested"
+  },
+  "indianapolis": {
+    "telemetry_files": 2,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "flat"
+  },
+  "road-america": {
+    "telemetry_files": 0,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "nested"
+  },
+  "sebring": {
+    "telemetry_files": 0,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "nested"
+  },
+  "Sonoma": {
+    "telemetry_files": 2,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "nested"
+  },
+  "virginia-international-raceway": {
+    "telemetry_files": 0,
+    "unique_cars": 0,
+    "golden_lap_time": null,
+    "structure_type": "nested"
+  }
+}

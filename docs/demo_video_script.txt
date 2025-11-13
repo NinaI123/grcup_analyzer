@@ -1,0 +1,39 @@
+
+TOYOTA GR CUP - RACING LINE OPTIMIZER COACH
+DEMO VIDEO SCRIPT
+
+[0:00-0:15] INTRODUCTION
+- Show Toyota GR Cup logo and "Racing Line Optimizer Coach" title
+- Brief overview: "Professional driver training tool using real telemetry data"
+
+[0:15-0:45] PROBLEM STATEMENT
+- "Drivers struggle to consistently find the optimal racing line"
+- "Traditional coaching relies on subjective feedback"
+- "Our solution: Data-driven lap comparison and golden lap analysis"
+
+[0:45-1:30] DATA DEMONSTRATION
+- Show raw telemetry data visualization
+- Demonstrate transformation from long to wide format
+- Highlight key signals: Speed, Throttle, Brake, Gear
+
+[1:30-2:30] GOLDEN LAP ANALYSIS
+- Show identification of fastest lap (Lap 15)
+- Demonstrate speed profile comparison
+- Highlight performance differences between laps
+
+[2:30-3:15] DRIVER INSIGHTS
+- Show key findings from analysis
+- Demonstrate specific areas for improvement
+- Show throttle and brake input comparisons
+
+[3:15-3:45] BENEFITS
+- "Objective, data-driven feedback"
+- "Identifies specific areas for improvement" 
+- "Accelerates driver development"
+- "Works with existing GR Cup telemetry data"
+
+[3:45-4:00] CONCLUSION
+- Call to action: "Try the Racing Line Optimizer Coach"
+- Contact information
+- Toyota GR Cup branding
+        
